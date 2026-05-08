@@ -2,6 +2,30 @@
 
 Piattaforma Full Stack per la gestione di eventi musicali e forum della community.
 
+## ✨ Contributors
+
+Il team di sviluppo al completo
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com">
+        <img src="https://github.com.png?size=100" width="100px;" alt="Ferdinando Mirante"/><br />
+        <sub><b>Ferdinando Mirante</b></sub>
+      </a><br />
+      <title="Code">💻</title> <title="Architecture">🏗️</title>
+    </td>
+    <td align="center">
+      <a href="https://github.com">
+        <img src="https://github.com.png?size=100" width="100px;" alt="Nome Socio"/><br />
+        <sub><b>Nome Socio</b></sub>
+      </a><br />
+      <title="Code">💻</title> <title="Design">🎨</title>
+    </td>
+  </tr>
+</table>
+
+
 ## 🚀 Tecnologie utilizzate
 - **Backend**: Java / Spring Boot / Maven
 - **Frontend**: Angular 
