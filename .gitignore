@@ -1,0 +1,14 @@
+# Impostazioni locali di VS Code (quello che hai postato)
+.vscode/
+
+# File compilati Java (Backend)
+**/target/
+**/*.class
+
+# Dipendenze e build Angular (Frontend)
+**/node_modules/
+**/.angular/
+**/dist/
+
+# File di ambiente (spesso contengono password del DB)
+.env

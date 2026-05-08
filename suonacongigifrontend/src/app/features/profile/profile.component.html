@@ -1,0 +1,70 @@
+<div class="container fade-in">
+  
+  @if (profile()) {
+    <header class="page-header">
+      <div>
+        <h1>Bentornato nel Backstage, {{ profile()?.username }}!</h1>
+        <p class="text-muted">{{ profile()?.email }}</p>
+      </div>
+      <div class="profile-avatar">
+        <img *ngIf="profile()?.profilePictureUrl; else avatarPlaceholder"
+             [src]="profile()?.profilePictureUrl"
+             alt="Foto profilo di {{ profile()?.username }}">
+        <ng-template #avatarPlaceholder>
+          <div class="avatar-placeholder">{{ profile()?.username?.charAt(0)?.toUpperCase() }}</div>
+        </ng-template>
+      </div>
+    </header>
+
+    <!-- GRIGLIA PULITA -->
+    <div class="profile-grid">
+      
+      <!-- COLONNA SINISTRA: IDENTITÀ MUSICALE -->
+      <div class="card profile-card">
+        <div class="card-header">
+          <h3 class="color-primary">🎸 Identità Musicale</h3>
+          <p class="text-muted small">
+            Definisci il tuo stile e le tue influenze per farti trovare dagli altri musicisti.
+          </p>
+        </div>
+        
+        <form [formGroup]="musicalForm">
+          <div class="field">
+            <label for="profilePictureUrl">URL immagine profilo (opzionale)</label>
+          <input id="profilePictureUrl" type="url" formControlName="profilePictureUrl"
+                 placeholder="https://example.com/avatar.jpg" class="w-100">
+        </div>
+
+        <app-musical-profile-form [formGroup]="musicalForm" />
+
+        <div class="form-actions mt-3">
+          <button (click)="saveMusicalProfile()" 
+                  class="btn btn-custom-petrol w-100" 
+                  [disabled]="musicalForm.invalid || loading.isLoading()">
+            
+            @if (loading.isLoading()) {
+              <span class="loader-small"></span>
+              <span>Sincronizzazione in corso...</span>
+            } @else {
+              <span>Salva Configurazione Artistica 🚀</span>
+            }
+          </button>
+        </div>
+        </form>
+      </div>
+
+      <!-- COLONNA DESTRA: GESTIONE AMICI -->
+      <div class="card profile-card">
+        <div class="card-header">
+          <h3 class="color-primary">🤝 La tua Crew</h3>
+          <p class="text-muted small">
+            Gestisci le tue connessioni.
+          </p>
+        </div>
+        <app-friends></app-friends>
+      </div>
+
+    </div>
+  }
+</div>
+

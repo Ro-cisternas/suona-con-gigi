@@ -1,0 +1,114 @@
+/* 1. STILE DELLA CARD PRINCIPALE */
+.card {
+    border: 1px solid rgba(255, 204, 0, 0.25);
+    background: var(--surface);
+    box-shadow: var(--shadow) !important;
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--text-main);
+}
+
+/* 2. TITOLI E TESTI */
+h1 {
+    letter-spacing: -1px;
+    color: var(--primary);
+}
+
+.bio-title {
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--primary);
+    margin-bottom: 8px !important;
+    margin-top: 15px !important;
+}
+
+/* 3. UNIFORMIAMO TUTTI I BADGE (Stile Jazz per tutti) */
+.badge, .bg-genre, .bg-artist, .bg-instrument {
+    background-color: var(--primary) !important; 
+    color: #000 !important;          
+    border: 1px solid var(--primary-dark) !important; 
+    
+    border-radius: 50px !important;       
+    padding: 8px 16px !important;         
+    font-weight: 700 !important;          
+    font-size: 0.85rem !important;         
+    display: inline-flex;
+    align-items: center;
+    text-transform: uppercase;            
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+    box-shadow: 0 10px 25px rgba(255, 204, 0, 0.15);
+}
+
+/* 4. TASTO RITORNO */
+.btn-custom-petrol {
+    background-color: var(--primary) !important;
+    color: #000 !important;
+    border: none !important;
+    border-radius: 25px !important;
+    padding: 12px 30px !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 30px !important;
+}
+
+.btn-custom-petrol:hover {
+    background-color: var(--primary-dark) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 204, 0, 0.25);
+}
+
+/* 5. BIO TEXT (Tirato su e non in corsivo) */
+.bio-text {
+    margin-top: -10px !important; 
+    font-style: normal !important;
+    color: var(--text-main);
+    line-height: 1.2;
+    display: block;
+    padding-top: 0 !important;
+}
+
+/* 6. ANIMAZIONE FADE-IN */
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.text-teal {
+    color: var(--primary) !important;
+}
+.public-avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid rgba(255, 204, 0, 0.3);
+}
+
+.public-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;          /* 🔥 IMPORTANTISSIMO */
+  border-radius: 50% !important;  /* 🔥 forza override */
+  object-fit: cover;
+}
+.public-avatar .avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--primary);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #040b00;
+  font-size: 42px;
+}

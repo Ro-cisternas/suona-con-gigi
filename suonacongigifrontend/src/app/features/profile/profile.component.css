@@ -1,0 +1,121 @@
+/* 1. GRIGLIA PRINCIPALE */
+.profile-grid {
+    display: grid; 
+    grid-template-columns: 1fr 350px; /* Colonna sinistra larga, destra fissa */
+    gap: 20px; 
+    align-items: start; 
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* 2. STILE DELLE CARD */
+.card {
+    background: var(--surface);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 204, 0, 0.15);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+    padding: 24px;
+    height: 100%;
+    color: var(--text-main);
+}
+
+.card-header {
+    margin-bottom: 1.5rem;
+}
+
+.card-header h3 {
+    margin: 0;
+    color: var(--primary);
+}
+
+.card-header p {
+    margin: 0.75rem 0 0;
+    color: var(--text-muted);
+}
+
+/* 3. TITOLI DELLE CARD NEL PROFILO */
+.color-primary {
+    color: var(--primary) !important;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* 4. HEADER DELLA PAGINA */
+.page-header {
+    margin-bottom: 30px;
+    padding: 1.5rem 1.5rem 1.4rem;
+    border-radius: 1rem;
+    background: rgba(255, 204, 0, 0.08);
+    border: 1px solid rgba(255, 204, 0, 0.25);
+}
+
+.page-header h1 {
+    color: var(--primary);
+    font-weight: 800;
+    margin: 0;
+}
+
+/* Responsive: se lo schermo è piccolo, le mette una sotto l'altra */
+@media (max-width: 992px) {
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.profile-avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid rgba(255, 204, 0, 0.35);
+  box-shadow: 0 12px 30px rgba(255, 204, 0, 0.15);
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  background-color: var(--primary);
+  color: #040b00;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 42px;
+}
+
+.field input[type="url"] {
+  cursor: text;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-main);
+  border: 1px solid rgba(255, 204, 0, 0.25);
+  border-radius: 18px;
+  padding: 14px 16px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field input[type="url"]:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(255, 204, 0, 0.2);
+}
+
+.btn-custom-petrol {
+  background: var(--primary);
+  border: 1px solid rgba(255, 204, 0, 0.3);
+  color: #000;
+}
+
+.btn-custom-petrol:hover:not(:disabled) {
+  background: var(--primary-dark);
+}
+

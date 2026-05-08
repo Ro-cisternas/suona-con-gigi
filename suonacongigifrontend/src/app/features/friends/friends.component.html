@@ -1,0 +1,65 @@
+<div class="crew-wrapper">
+  
+  <!-- Tasto di apertura -->
+  <button (click)="toggleCrew()" class="btn btn-custom-petrol w-100 d-flex justify-content-between align-items-center mb-3">
+    {{ isExpanded ? 'Chiudi la Crew 🔼' : 'Gestisci la tua Crew 🔽' }}
+    @if (friends.length>0) {
+      <span class="badge bg-light text-dark">{{ friends.length }}</span>
+    }
+  </button>
+
+  @if (isExpanded) {
+    <div class="crew-content fade-in">
+
+      <!-- Messaggi di feedback unificati -->
+      @if (successMessage || errorMessage) {
+        <div [class]="successMessage ? 'alert alert-success' : 'alert alert-danger'" class="p-2 small shadow-sm">
+          {{ successMessage || errorMessage }}
+        </div>
+      }
+
+      <!-- SEZIONE INVITO -->
+      <div class="invite-section-spacer mb-4 d-flex gap-2">
+        <input type="text" class="form-control custom-input" [(ngModel)]="targetUsername" placeholder="Username musicista...">
+        <button class="btn btn-custom-petrol shadow-sm" (click)="onSendRequest()">Invita</button>
+      </div>
+
+      <!-- SEZIONE RICHIESTE PENDENTI -->
+      @if (pendingRequests.length) {
+        <div class="requests-box card p-3 mb-3 shadow-sm border-0">
+          <h3 class="box-title"><span class="icon-style">🔔</span> Richieste</h3>
+          <ul class="list-group list-group-flush">
+            @for (req of pendingRequests; track req.id) {
+              <li class="list-group-item d-flex flex-column align-items-start py-2">
+                <span (click)="goToProfile(req.username)" class="clickable-username">
+                  🎸 {{ req.username }}
+                </span>
+                <div class="button-group-fix"> 
+                  <button class="btn btn-custom-petrol btn-sm" (click)="onAccept(req.id)">Accetta</button>
+                  <button class="btn btn-custom-petrol btn-reject btn-sm" (click)="onReject(req.id)">Rifiuta</button>
+                </div>
+              </li>
+            }
+          </ul>
+        </div>
+      }
+
+      <!-- LISTA AMICI -->
+      <div class="friends-box card p-3 border-0 shadow-sm">
+        <h3 class="box-title"><span class="icon-style">👥</span> Crew</h3>
+        <ul class="list-group list-group-flush">
+          @for (friend of friends; track friend.id) {
+            <li class="list-group-item px-0">
+              <span (click)="goToProfile(friend.username)" class="clickable-username fw-medium">
+                🎸 {{ friend.username }}
+              </span>
+            </li>
+          } @empty {
+            <p class="text-muted mb-0 small">Nessun membro nella tua crew.</p>
+          }
+        </ul>
+      </div>
+
+    </div>
+  }
+</div>

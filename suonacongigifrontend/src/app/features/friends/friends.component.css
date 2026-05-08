@@ -1,0 +1,122 @@
+/* --- BOTTONI BASE --- */
+.btn-custom-petrol {
+    background-color: var(--primary) !important;
+    color: #000 !important;
+    border: none !important;
+    border-radius: 20px !important;
+    font-weight: 600;
+    padding: 8px 24px; 
+    transition: all 0.3s ease;
+    white-space: nowrap; 
+}
+
+.btn-custom-petrol:hover {
+    background-color: var(--primary-dark) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(255, 204, 0, 0.25);
+}
+
+/* Versione piccola (Accetta/Rifiuta) */
+.btn-sm.btn-custom-petrol {
+    padding: 5px 12px !important;
+    font-size: 0.85rem !important;
+}
+
+.btn-reject {
+    background-color: #8b0000 !important; 
+}
+
+.btn-reject:hover {
+    background-color: #660000 !important;
+}
+
+/* --- INPUT E INVITO --- */
+.invite-section-spacer {
+    margin-top: 30px !important;
+    border-top: 1px solid rgba(255, 204, 0, 0.25);
+    padding-top: 20px;
+    display: flex !important;
+    align-items: center;
+    gap: 12px !important;
+}
+
+.custom-input {
+    border-radius: 20px !important;
+    border: 1px solid rgba(255, 204, 0, 0.35) !important;
+    padding: 10px 15px !important;
+    flex-grow: 1;
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text-main);
+}
+
+.custom-input:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 204, 0, 0.25);
+    outline: none;
+}
+
+/* --- LISTE E CARD --- */
+.list-group-item {
+    border: none !important;
+    background: rgba(255, 204, 0, 0.04) !important;
+    display: flex !important;
+    flex-direction: column !important; 
+    align-items: flex-start !important; 
+    padding: 16px 18px !important;
+    border-radius: 18px !important;
+    margin-bottom: 10px !important;
+}
+
+/* Stile per i nomi cliccabili (ottimizzato per l'HTML nuovo) */
+.clickable-username {
+    cursor: pointer;
+    color: var(--primary);
+    font-weight: 600;
+    line-height: 1.1 !important;     
+    margin-bottom: 5px !important; 
+    display: inline-block;
+}
+
+.clickable-username:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* --- CONTROLLO DISTANZE --- */
+.button-group-fix {
+    display: flex !important;
+    gap: 10px !important; /* Distanza tra Accetta e Rifiuta */
+    margin-top: 3px !important; /* Distanza dal nome */
+}
+
+.button-group-fix button {
+    flex: 0 1 auto !important; 
+    width: auto !important;
+}
+
+.box-title {
+    color: var(--primary) !important;
+    font-size: 1.2rem !important;
+    font-weight: 700 !important; 
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px !important;
+}
+
+.card {
+    border-radius: 15px !important;
+    border: 1px solid rgba(255, 204, 0, 0.25) !important;
+    background: var(--surface) !important;
+    box-shadow: var(--shadow) !important;
+}
+
+/* --- ANIMAZIONI E UTILS --- */
+.fade-in { animation: fadeIn 0.4s ease-in-out; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+ul { list-style: none !important; padding-left: 0 !important; }
