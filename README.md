@@ -4,23 +4,49 @@ Piattaforma Full Stack per la gestione di eventi musicali e forum della communit
 
 ## ✨ Contributors
 
-Il team di sviluppo al completo
-
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com">
-        <img src="https://github.com.png?size=100" width="100px;" alt="Ferdinando Mirante"/><br />
-        <sub><b>Ferdinando Mirante</b></sub>
-      </a><br />
-      <title="Code">💻</title> <title="Architecture">🏗️</title>
+      <a href="https://github.com/FerdinandoMirante">
+        <img src="https://github.com/FerdinandoMirante.png?size=100" width="100px;" alt="FerdinandoMirante"/><br />
+        <b>Ferdinando Mirante</b>
+      </a>
     </td>
     <td align="center">
-      <a href="https://github.com">
-        <img src="https://github.com.png?size=100" width="100px;" alt="Nome Socio"/><br />
-        <sub><b>Nome Socio</b></sub>
-      </a><br />
-      <title="Code">💻</title> <title="Design">🎨</title>
+      <a href="https://github.com/maram-aouini">
+        <img src="https://github.com/maram-aouini.png" width="100px;" alt="maram-aouini"/><br />
+        <b>Maram Aouini</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/AndreaPose">
+        <img src="https://github.com/AndreaPose.png?size=100" width="100px;" alt="AndreaPose"/><br />
+        <b>Andrea Lino Posenato</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Ro-cisternas">
+        <img src="https://github.com/Ro-cisternas.png?size=100" width="100px;" alt="Ro-cisternas"/><br />
+        <b>Roxana Cisternas</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/gabrimottazz">
+        <img src="https://github.com/gabrimottazz.png?size=100" width="100px;" alt="gabrimottazz"/><br />
+        <b>Gabriele Motta</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/FrancescoDB02">
+        <img src="https://github.com/FrancescoDB02.png?size=100" width="100px;" alt="FrancescoDB02"/><br />
+        <b>Francesco De Bellis</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/valerio1000">
+        <img src="https://github.com/valerio1000.png?size=100" width="100px;" alt="valerio1000"/><br />
+        <b>Valerio Bartoli</b>
+      </a>
     </td>
   </tr>
 </table>
